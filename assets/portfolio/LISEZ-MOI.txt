@@ -1,0 +1,4 @@
+Déposez ici les vraies captures d'écran des deux sites clients (ratio 16:10 conseillé, ex. 1600x1000) :
+  spb-international.webp
+  luxury-auto-parts.webp
+Le site les détecte automatiquement et remplace l'aperçu illustratif. Aucun code à modifier.
