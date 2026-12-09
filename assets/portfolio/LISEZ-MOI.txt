@@ -1,4 +1,21 @@
-Déposez ici les vraies captures d'écran des deux sites clients (ratio 16:10 conseillé, ex. 1600x1000) :
-  spb-international.webp
-  luxury-auto-parts.webp
-Le site les détecte automatiquement et remplace l'aperçu illustratif. Aucun code à modifier.
+Dossier des réalisations visuelles et vidéo du portfolio DigiPulse
+=================================================================
+
+Déjà intégré :
+- luxury-auto-parts.webp (capture réelle de Luxury Auto Parts International)
+
+À déposer ici lorsque vous êtes prêt :
+1. Capture site web SPB International (ratio 16:10 conseillé) :
+   spb-international.webp
+   -> puis renseignez `spbWebScreenshot: "assets/portfolio/spb-international.webp"` dans `script.js`
+
+2. Trois réalisations graphiques publicitaires / réseaux sociaux :
+   visuel-1.webp
+   visuel-2.webp
+   visuel-3.webp
+   -> puis ajoutez les 3 entrées dans `CONFIG.PORTFOLIO_MEDIA.visuals` dans `script.js`
+
+3. Une vidéo publicitaire courte (15 à 20 secondes, format MP4 optimisé web) + miniature optionnelle :
+   video-pub.mp4
+   video-poster.webp
+   -> puis renseignez `CONFIG.PORTFOLIO_MEDIA.video` dans `script.js`
